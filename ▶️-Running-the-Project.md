@@ -18,3 +18,9 @@ Backend (Server)
 cd server
 npm install
 ```
+
+Frontend (Client)
+```ruby
+cd ../client
+npm install
+```
