@@ -8,5 +8,5 @@ This page explains how to run the **Game Tracker MERN application** locally.
 
 ```bash
 git clone https://github.com/Cillianw22/game-tracker.git
-cd game-tracker```
+cd game-tracker
 
