@@ -24,3 +24,10 @@ Frontend (Client)
 cd ../client
 npm install
 ```
+
+## 3️⃣ Configure Environment Variables
+Create a .env file inside the server directory:
+```ruby
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
