@@ -37,7 +37,7 @@ PORT=5000
 cd server
 npm run dev
 ```
-
+port runs on http://localhost:4000/
 ## 5️⃣ Start the Frontend Client
 
 Open a new terminal window and run:
@@ -45,3 +45,7 @@ Open a new terminal window and run:
 cd client
 npm run dev
 ```
+
+##6️⃣ Open the Application
+
+Open your browser and go to http://localhost:5173/
