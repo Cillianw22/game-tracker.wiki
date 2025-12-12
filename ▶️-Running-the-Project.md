@@ -1,6 +1,6 @@
 # ▶️ Running the Project
 
-This guide explains how to run the **Game Tracker MERN application** locally.
+This page explains how to run the **Game Tracker MERN application** locally.
 
 ---
 
@@ -9,7 +9,4 @@ This guide explains how to run the **Game Tracker MERN application** locally.
 ```bash
 git clone https://github.com/Cillianw22/game-tracker.git
 cd game-tracker
-
-
-##2️⃣ Install Dependencies
-Backend (Server)
+kend (Server)
