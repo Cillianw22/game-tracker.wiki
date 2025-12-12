@@ -11,4 +11,10 @@ git clone https://github.com/Cillianw22/game-tracker.git
 cd game-tracker
 ```
 
-hi
+## 2️⃣ Install Dependencies
+Backend (Server)
+
+```ruby
+cd server
+npm install
+```
