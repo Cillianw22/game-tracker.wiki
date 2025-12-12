@@ -31,3 +31,9 @@ Create a .env file inside the server directory:
 MONGO_URI=your_mongodb_connection_string
 PORT=5000
 ```
+
+## 4️⃣ Start the Backend Server
+```ruby
+cd server
+npm run dev
+```
