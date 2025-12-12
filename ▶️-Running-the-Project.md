@@ -43,5 +43,5 @@ npm run dev
 Open a new terminal window and run:
 ```ruby
 cd client
-npm start
+npm run dev
 ```
