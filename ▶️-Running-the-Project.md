@@ -37,3 +37,11 @@ PORT=5000
 cd server
 npm run dev
 ```
+
+## 5️⃣ Start the Frontend Client
+
+Open a new terminal window and run:
+```ruby
+cd client
+npm start
+```
